@@ -90,3 +90,11 @@ This is a place for creators, developers, and enthusiasts to share their project
 | Author                                   | Documentation                                   | Web Integration URL                                 | Try it now!                                                                                                                                                                                                                                                                                                 |
 | :--------------------------------------- | :----------------------------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [@mrgogo7](https://github.com/mrgogo7)   | [nzxt-esc](https://github.com/mrgogo7/nzxt-esc) | https://nzxt-esc.pages.dev/ | [NZXT CAM :arrow_upper_right:](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.pages.dev/)<br>[NZXT CAM Beta :arrow_upper_right:](https://cam-beta-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.pages.dev/) |
+
+## coffeeless
+
+> A free, open-source screen designer for Kraken LCDs: color, image, GIF or video backgrounds (including files from your PC), live sensor and clock layers in any Google Font, shapes, alerts that recolor or blink a layer by temperature or load, and presets you can share as a link. No account, no build step, no analytics.
+
+| Author | Documentation | Web Integration URL | Try it now! |
+| :--- | :--- | :--- | :--- |
+| [@solorzajc](https://github.com/solorzajc) | [coffeeless](https://github.com/solorzajc/coffeeless) | https://solorzajc.github.io/coffeeless/ | [NZXT CAM :arrow_upper_right:](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://solorzajc.github.io/coffeeless/)<br>[NZXT CAM Beta :arrow_upper_right:](https://cam-beta-redirect.nzxt.com/action/load-web-integration?url=https://solorzajc.github.io/coffeeless/) |
