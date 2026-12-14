@@ -90,3 +90,11 @@ This is a place for creators, developers, and enthusiasts to share their project
 | Author                                   | Documentation                                   | Web Integration URL                                 | Try it now!                                                                                                                                                                                                                                                                                                 |
 | :--------------------------------------- | :----------------------------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [@mrgogo7](https://github.com/mrgogo7)   | [nzxt-esc](https://github.com/mrgogo7/nzxt-esc) | https://nzxt-esc.pages.dev/ | [NZXT CAM :arrow_upper_right:](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.pages.dev/)<br>[NZXT CAM Beta :arrow_upper_right:](https://cam-beta-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.pages.dev/) |
+
+## Night Drive · NZXT Kraken Edition
+
+> A living synthwave highway for NZXT Kraken LCD displays featuring real-time CPU, GPU and coolant telemetry, thermal alerts, 8 dynamic landscapes, 7 cars, live local weather and solar/lunar cycles, 20+ random encounters, seasonal themes, automatic Gaming/AFK modes, and an optional Windows edition with Spotify and 12-band audio visualization.
+
+| Author | Documentation | Web Integration URL | Try it now! |
+| :--- | :--- | :--- | :--- |
+| [@paell0](https://github.com/paell0) | [night-drive-nzxt-kraken-edition](https://github.com/paell0/night-drive-nzxt-kraken-edition) | https://paell0.github.io/night-drive-nzxt-kraken-edition/ | [NZXT CAM :arrow_upper_right:](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://paell0.github.io/night-drive-nzxt-kraken-edition/)<br>[NZXT CAM Beta :arrow_upper_right:](https://cam-beta-redirect.nzxt.com/action/load-web-integration?url=https://paell0.github.io/night-drive-nzxt-kraken-edition/) |
