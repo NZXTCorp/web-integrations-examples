@@ -90,3 +90,16 @@ This is a place for creators, developers, and enthusiasts to share their project
 | Author                                   | Documentation                                   | Web Integration URL                                 | Try it now!                                                                                                                                                                                                                                                                                                 |
 | :--------------------------------------- | :----------------------------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [@mrgogo7](https://github.com/mrgogo7)   | [nzxt-esc](https://github.com/mrgogo7/nzxt-esc) | https://nzxt-esc.pages.dev/ | [NZXT CAM :arrow_upper_right:](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.pages.dev/)<br>[NZXT CAM Beta :arrow_upper_right:](https://cam-beta-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.pages.dev/) |
+
+## Grok Bot Kraken Display
+
+> A live Grok Bot animation for the Kraken LCD: your main Grok Bot works in the center with the official 3D working animation while up to 9 of your other bots walk by, chat, and huddle in the background. Pick any of the 25 Grok Bot shapes and 12 colors in the built-in configurator, or paste one prompt into your Grok Bot to set it up with your own bots automatically.
+
+| Author                               | Documentation                                                                     | Web Integration URL                                 | Try it now!                                                                                                                                                                                                                                                                                                                                    |
+| :----------------------------------- | :-------------------------------------------------------------------------------- | :-------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [@Drazine](https://github.com/Drazine) | [grokbot-nzxt-display](https://github.com/Drazine/grokbot-nzxt-display) | https://drazine.github.io/grokbot-nzxt-display/ | [NZXT CAM :arrow_upper_right:](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://drazine.github.io/grokbot-nzxt-display/)<br>[NZXT CAM Beta :arrow_upper_right:](https://cam-beta-redirect.nzxt.com/action/load-web-integration?url=https://drazine.github.io/grokbot-nzxt-display/) |
+
+
+
+
+
